@@ -44,21 +44,21 @@ With a method that takes in a cursor and outputs the rows from the query 5 at a 
 Using the menu util class to provide some type of pagination, allow the user to swap between pages
 Song and playlist search, and Artist search
 1ST solution attempt for search playlists and songs (ALSO WOULD WORK FOR ARTISTS)
--          Create a view for the query on playlists and songs
-o	One query per keyword entered, using the LIKE operator
-o	Join all these together
-o	Group by the song name or playlist name
-o	Then count the number of songId or playlistId
-o	Then finally group the number 
+* Create a view for the query on playlists and songs
+  * One query per keyword entered, using the LIKE operator
+  * Join all these together
+  * Group by the song name or playlist name
+  * Then count the number of songId or playlistId
+  * Then finally group the number 
 
-https://stackoverflow.com/questions/4410521/sql-multiple-words-search-ordered-by-number-of-matches
+[Stak overflow link, order by number of matches](https://stackoverflow.com/questions/4410521/sql-multiple-words-search-ordered-by-number-of-matches)
 
 
-Testing Strategy
+## Testing Strategy
  
 The testing strategy discusses your general strategy for testing, with the scenarios being tested, the coverage of your test cases and (if applicable) some statistics on the number of bugs found and the nature of those bugs.
 
-Group Work Strategy
+## Group Work Strategy
 
 The group work strategy must list the breakdown of the work items among partners, both the time spent (an estimate) and the progress made by each partner, and your method of coordination to keep the project on track. The design document should also include documentation of any decision you have made which is not in the project specification or any coding you have done beyond or different from what is required.
 
