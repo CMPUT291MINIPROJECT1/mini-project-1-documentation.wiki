@@ -1,12 +1,16 @@
 # DESIGN DOCUMENT
-## MINI PROJECT 1
-Ian Gauk
-Yuxi Chen
-Luke Wismer
+## MINI PROJECT 1 Team
+<p>Ian Gauk</p>
+<p>Yuxi Chen</p>
+<p>Luke Wismer</p>
 
 ## General overview
  
 The general overview of the system gives a high-level introduction and may include a diagram showing the flow of data between different components; this can be useful for both users and developers of your application.
+
+This is still to be determined, but the general idea thus far is to create different classes that represent the screens of the application and have their own API to interact with the database however they might need to. Data is meant to flow from screen to screen, so one screen may provide the information that another screen requires.
+
+The challenge so far has been to find a design where the screens do not need to know what the next screen is, the best would be some type of controller class that controls the flow of data throughout the application, but then how do we know when a screen is done what it needs to do? How we have it now makes it so that we cannot have circular loops between components. What we could have instead is potentially a single class that acts as an interface to going to the screens that just instantiates the classes... imma try that rn actually.
  
 ## Detailed design
  
