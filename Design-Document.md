@@ -61,11 +61,12 @@ The group work strategy must list the breakdown of the work items among partners
 We used discord primarily to communicate what group members were doing and what was left to be done as well as our documentation page.
 
 ### Ian
-Time spent (approximate): 6h
+Time spent (approximate): 8h
 * Finalized the menu helper class `create_menu`
 * Created the login screen
 * Started on the session screen and implemented start and end session
 * Worked on documentation
 * Fixed circular dependencies in design in order to implement logout functionality
+* Created a SQL helper class and unit tests for this that allows us to standardize printing output of cursor results and caches results for pagination when required
 
 
