@@ -101,6 +101,7 @@ Time spent (approximate): 13h
 * Maintained program flow from selecting artists all the way through to playing a song
 * Provided comments and documentation to public methods 
 * Performed code quality checks and frequently documented new issues in the repository to optimize code quality
+* Tested the API functions with test data
 
 
 ### Yuxi
