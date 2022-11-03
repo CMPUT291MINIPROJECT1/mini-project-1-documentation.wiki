@@ -4,11 +4,11 @@
 <p>Yuxi Chen</p>
 <p>Luke Wismer</p>
 
-## General overview
+## General Overview
  
 The general overview of the system gives a high-level introduction and may include a diagram showing the flow of data between different components; this can be useful for both users and developers of your application.
 
-The application is broken down in classes that represent the screens of the application. These screens have their own API to interact with the database however they might need to. Data flows from screen to screen through the help of a controller class, which defines what is needed for these swaps.
+The application is broken down into classes that represent the application's screens. These screens have an API to interact with the database however they might need to. Data flow from screen to screen through the help of a controller class, which defines what is needed for these swaps. We also have a config file that holds global variables and a single cursor instance used throughout the application.
  
 ## Detailed design
  
@@ -33,7 +33,7 @@ This class is meant to represent the choices one can make when they have selecte
 This class is the API used to communicate without a database from the songs screen. It provides methods to create playlists, get song information, and more. Interacts with the `UserApi` to create sessions when these do not already exist.
 
 ### MenuHelper
-This file contains methods that are meant to help us create menus for our application; this includes obtaining input from our users and error handling. It is imported by every single screen class in order to create standardized menus throughout the application.
+This file contains methods that are meant to help us create menus for our application; this includes obtaining input from our users and error handling. It is imported by every single screen class to create standardized menus throughout the application.
 
 #### Methods
 ```
@@ -70,6 +70,7 @@ We created some unit tests to verify the code in isolation using pythons `unitte
 * Infinite loops in the login screen when the user has no login and when it is impossible to select a correct row number
 * Bug selecting a row in a paginated cache (invalid row when the row was within the range)
 * Bug where rows would not print with correct spacing (overflow when printing using the `SqlHelper` methods)
+* Users were able to enter blank keywords or no keywords
 
 ## Group Work Strategy
 
@@ -79,7 +80,7 @@ The group work strategy must list the breakdown of the work items among partners
 We used discord primarily to communicate what group members were doing and what was left to be done (plus GitHub issues for issues found along the way) as well as our documentation page.
 
 ### Ian
-Time spent (approximate): 18h
+Time spent (approximate): 24h
 * Create a menu helper file including `create_menu` method
 * Created the login screen
 * Implemented base of user screen including starting and ending sessions and searching for songs or playlists by keywords
@@ -87,5 +88,7 @@ Time spent (approximate): 18h
 * Created a SQL helper file and unit tests for this that allows us to standardize printing output of cursor results and caches results for pagination when required using query caches and helper methods
 * Created the `Song` screen and API methods to interact with any given song as required
 * Created the documentation page and updated it regularly
+* Performed smoke tests on the application
+* Standardized UI design
 
 
