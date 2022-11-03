@@ -91,7 +91,7 @@ Time spent (approximate): 24h
 * Performed smoke tests on the application
 * Standardized UI design
 
-## Luke
+### Luke
 Time spent (approximate): 12h
 * Created artist selection UI and implementation
 * Completed queries for artists and songs based on keywords
