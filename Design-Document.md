@@ -91,4 +91,12 @@ Time spent (approximate): 24h
 * Performed smoke tests on the application
 * Standardized UI design
 
+## Luke
+Time spent (approximate): 12h
+* Created artist selection UI and implementation
+* Completed queries for artists and songs based on keywords
+* Maintained program flow from selecting artists all the way through to playing a song
+* Provided comments and documentation to public methods 
+* Performed code quality checks and frequently documented new issues in the repository to optimize code quality
+
 
