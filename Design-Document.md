@@ -95,7 +95,7 @@ Time spent (approximate): 24h
 * Standardized UI design
 
 ### Luke
-Time spent (approximate): 12h
+Time spent (approximate): 13h
 * Created artist selection UI and implementation
 * Completed queries for artists and songs based on keywords
 * Maintained program flow from selecting artists all the way through to playing a song
